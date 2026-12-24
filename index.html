@@ -1,1 +1,235 @@
-Hello World
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dongmyeong Lee</title>
+  <meta name="description" content="Dongmyeong Lee — Ph.D. Student in Computer Science at UT Austin. Research in humanoid robotics, real-to-sim-to-real transfer, and long-term autonomy.">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main>
+    <header class="header">
+      <div class="header-main">
+        <h1>Dongmyeong Lee</h1>
+        <p class="affiliation">Ph.D. Student in Computer Science · The University of Texas at Austin</p>
+        <div class="bio">
+          <p>
+            I work on <strong>humanoid robotics</strong>, <strong>real-to-sim-to-real transfer</strong>, and
+            <strong>long-term autonomy</strong> with
+            <a href="https://www.joydeepb.com/" target="_blank" rel="noopener noreferrer">Prof. Joydeep Biswas</a>
+            in the
+            <a href="https://amrl.cs.utexas.edu/" target="_blank" rel="noopener noreferrer">Autonomous Mobile Robotics Lab (AMRL)</a>.
+          </p>
+          <p>
+            Previously, I earned an M.S. in Mechanical Engineering at the University of Michigan with
+            <a href="https://websites.umich.edu/~grizzle/" target="_blank" rel="noopener noreferrer">Prof. Jessy W. Grizzle</a>,
+            worked as a mechanical engineer at Samsung Electronics, and received my B.S. from Seoul National University.
+          </p>
+          <p class="status-line">
+            Looking for <strong>Summer 2027 research internships</strong> in robotics and robot learning.
+          </p>
+        </div>
+        <nav class="links" aria-label="Profile links">
+          <a href="mailto:domlee@utexas.edu">domlee@utexas.edu</a>
+          <a href="cv/CV_Dongmyeong_Lee.pdf" target="_blank" rel="noopener noreferrer">CV</a>
+          <a href="https://scholar.google.com/citations?user=7RRF_yIAAAAJ" target="_blank" rel="noopener noreferrer">Google Scholar</a>
+          <a href="https://github.com/dom-lee" target="_blank" rel="noopener noreferrer">GitHub</a>
+        </nav>
+      </div>
+
+      <!-- Replace placeholder div with: <img class="portrait-media" src="assets/profile.jpg" alt="Dongmyeong Lee"> -->
+      <div class="portrait-slot" role="img" aria-label="Portrait placeholder">
+        <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true">
+          <circle cx="12" cy="8" r="4"/>
+          <path d="M4 20c1.5-4 5-6 8-6s6.5 2 8 6"/>
+        </svg>
+        <span>Portrait</span>
+      </div>
+    </header>
+
+    <section id="research">
+      <div class="section-head">
+        <h2>Selected Work</h2>
+        <span class="section-meta">* equal contribution</span>
+      </div>
+
+      <div class="featured-list">
+        <article class="featured-item">
+          <!-- Replace with: <video class="thumb-media" src="assets/proprioground.mp4" autoplay loop muted playsinline></video> (or <img class="thumb-media" src="assets/proprioground.png" alt="ProprioGround">) -->
+          <div class="thumb-slot">
+            <div>ProprioGround</div>
+            <div>video / teaser</div>
+          </div>
+          <div>
+            <div class="pub-title">ProprioGround: Distributional Grounding for Humanoid Real-to-Sim-to-Real Transfer</div>
+            <div class="pub-authors"><strong>D. Lee</strong>, A. Lu, Z. Xu, G. Warnell, P. Stone, J. Biswas</div>
+            <div class="pub-meta">
+              <span class="pub-venue">RSS 2027 (under review)</span>
+            </div>
+            <p class="pub-summary">
+              Transfers unseen jogging policies to Booster T1/T2 hardware from walking proprioception alone
+              by jointly learning simulator parameter distributions and a stochastic dynamics residual.
+            </p>
+          </div>
+        </article>
+
+        <article class="featured-item">
+          <!-- Replace with: <video class="thumb-media" src="assets/bev-patch-pf.mp4" autoplay loop muted playsinline></video> (or <img class="thumb-media" src="assets/bev-patch-pf.png" alt="BEV-Patch-PF">) -->
+          <div class="thumb-slot">
+            <div>BEV-Patch-PF</div>
+            <div>video / teaser</div>
+          </div>
+          <div>
+            <div class="pub-title">BEV-Patch-PF: Particle Filtering with BEV-Aerial Feature Matching for Off-Road Geo-Localization</div>
+            <div class="pub-authors"><strong>D. Lee</strong>, J. Quattrociocchi, C. Ellis, R. Rana, A. Adkins, A. Uccello, G. Warnell, J. Biswas</div>
+            <div class="pub-meta">
+              <span class="pub-venue">ICRA 2026</span>
+              <span class="pub-links">
+                <a href="https://arxiv.org/abs/2512.15111" target="_blank" rel="noopener noreferrer">[arXiv]</a>
+                <a href="https://amrl.cs.utexas.edu/bev-patch-pf/" target="_blank" rel="noopener noreferrer">[Web]</a>
+                <a href="https://github.com/ut-amrl/bev-patch-pf" target="_blank" rel="noopener noreferrer">[Code]</a>
+              </span>
+            </div>
+            <p class="pub-summary">
+              10 Hz GPS-free ground-robot localization under heavy canopy and shadows via BEV-to-aerial feature matching.
+            </p>
+          </div>
+        </article>
+
+        <article class="featured-item">
+          <!-- Replace with: <video class="thumb-media" src="assets/humanoid-soccer.mp4" autoplay loop muted playsinline></video> (or <img class="thumb-media" src="assets/humanoid-soccer.png" alt="Humanoid Soccer">) -->
+          <div class="thumb-slot">
+            <div>Humanoid Soccer</div>
+            <div>video / teaser</div>
+          </div>
+          <div>
+            <div class="pub-title">Learning Agile Striker Skills for Humanoid Soccer Robots from Noisy Sensory Input</div>
+            <div class="pub-authors">Z. Xu, M. Seo, <strong>D. Lee</strong>, H. Fu, J. Hu, J. Cui, Y. Jiang, Z. Wang, A. Brund, J. Biswas, P. Stone</div>
+            <div class="pub-meta">
+              <span class="pub-venue">ICRA 2026</span>
+              <span class="pub-links">
+                <a href="https://arxiv.org/abs/2512.06571" target="_blank" rel="noopener noreferrer">[arXiv]</a>
+                <a href="https://humanoidsoccer.github.io" target="_blank" rel="noopener noreferrer">[Web]</a>
+                <a href="https://github.com/Daffan/humanoid-soccer" target="_blank" rel="noopener noreferrer">[Code]</a>
+              </span>
+            </div>
+            <p class="pub-summary">
+              Sim-to-real RL striker skills deployed onboard Booster T1 humanoid robots for autonomous RoboCup play
+              (UT Austin Villa Team Lead; 4th of 22 teams, RoboCup 2026).
+            </p>
+          </div>
+        </article>
+      </div>
+
+      <h3 class="subhead">Other Publications</h3>
+      <div class="compact-pubs">
+        <div class="compact-row">
+          <span class="year">2026</span>
+          <div>
+            <div class="pub-title">OVerSeeC: Open-Vocabulary Costmap Generation from Satellite Images and Natural Language</div>
+            <div class="pub-authors">R. Rana, J. Quattrociocchi, <strong>D. Lee</strong>, C. Ellis, A. Adkins, A. Uccello, G. Warnell, J. Biswas</div>
+            <div class="pub-meta">
+              <span class="pub-venue">ICRA 2026</span>
+              <span class="pub-links">
+                <a href="https://arxiv.org/abs/2602.18606" target="_blank" rel="noopener noreferrer">[arXiv]</a>
+                <a href="https://amrl.cs.utexas.edu/overseec/" target="_blank" rel="noopener noreferrer">[Web]</a>
+                <a href="https://github.com/ut-amrl/overseec" target="_blank" rel="noopener noreferrer">[Code]</a>
+              </span>
+            </div>
+          </div>
+        </div>
+
+        <div class="compact-row">
+          <span class="year">2025</span>
+          <div>
+            <div class="pub-title">CLOVER: Context-Aware Long-Term Object Viewpoint- and Environment-Invariant Representation Learning</div>
+            <div class="pub-authors">A. Adkins*, <strong>D. Lee</strong>*, J. Biswas</div>
+            <div class="pub-meta">
+              <span class="pub-venue">IEEE RA-L 2025</span>
+              <span class="pub-links">
+                <a href="https://arxiv.org/abs/2407.09718" target="_blank" rel="noopener noreferrer">[arXiv]</a>
+                <a href="https://github.com/ut-amrl/clover" target="_blank" rel="noopener noreferrer">[Code]</a>
+                <a href="https://www.youtube.com/watch?v=Pz_u3ORTIWc" target="_blank" rel="noopener noreferrer">[Video]</a>
+              </span>
+            </div>
+          </div>
+        </div>
+
+        <div class="compact-row">
+          <span class="year">2025</span>
+          <div>
+            <div class="pub-title">Spatiotemporal Contrastive Learning for Cross-View Video Localization in Unstructured Off-Road Terrains</div>
+            <div class="pub-authors">Z. Deng, <strong>D. Lee</strong>, A. Adkins, J. Quattrociocchi, C. Ellis, J. Biswas</div>
+            <div class="pub-meta">
+              <span class="pub-venue">arXiv:2506.05250</span>
+              <span class="pub-links">
+                <a href="https://arxiv.org/abs/2506.05250" target="_blank" rel="noopener noreferrer">[arXiv]</a>
+                <a href="https://www.youtube.com/watch?v=y5wL8nUEuH0" target="_blank" rel="noopener noreferrer">[Video]</a>
+              </span>
+            </div>
+          </div>
+        </div>
+
+        <div class="compact-row">
+          <span class="year">2023</span>
+          <div>
+            <div class="pub-title">Informable Multi-Objective and Multi-Directional RRT* System for Robot Path Planning</div>
+            <div class="pub-authors">J.-K. Huang, Y. Tan, <strong>D. Lee</strong>, V. Desaraju, J. W. Grizzle</div>
+            <div class="pub-meta">
+              <span class="pub-venue">ICRA 2023</span>
+              <span class="pub-links">
+                <a href="https://arxiv.org/abs/2205.14853" target="_blank" rel="noopener noreferrer">[arXiv]</a>
+                <a href="https://github.com/UMich-BipedLab/IMOMD-RRTStar" target="_blank" rel="noopener noreferrer">[Code]</a>
+                <a href="https://www.youtube.com/watch?v=NYrYsh_4nfo" target="_blank" rel="noopener noreferrer">[Video]</a>
+              </span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="background">
+      <div class="section-head">
+        <h2>Background &amp; Systems</h2>
+      </div>
+      <div class="timeline">
+        <div class="timeline-row">
+          <span class="timeline-date">2023 – Present</span>
+          <div>
+            <span class="role-org">UT Austin (AMRL)</span> · Ph.D. in Computer Science
+            <div class="role-sub">
+              UT Austin Villa Humanoid Soccer Team Lead (RoboCup 2025–2026) ·
+              <a href="https://www.cs.utexas.edu/~AustinVilla/humanoid/" target="_blank" rel="noopener noreferrer">Team Page</a>
+            </div>
+          </div>
+        </div>
+        <div class="timeline-row">
+          <span class="timeline-date">2021 – 2023</span>
+          <div>
+            <span class="role-org">University of Michigan (Biped Robotics Lab)</span> · M.S. in Mechanical Engineering
+            <div class="role-sub">
+              Built map-free, GPS-free bipedal autonomy stack on Cassie (400 m outdoor, 200 m indoor) ·
+              <a href="https://www.youtube.com/watch?v=1S78UwkE0yg" target="_blank" rel="noopener noreferrer">Demo Video</a>
+            </div>
+          </div>
+        </div>
+        <div class="timeline-row">
+          <span class="timeline-date">2017 – 2021</span>
+          <div>
+            <span class="role-org">Samsung Electronics</span> · Mechanical Engineer, Consumer Electronics (Suwon, Korea)
+          </div>
+        </div>
+        <div class="timeline-row">
+          <span class="timeline-date">Service</span>
+          <div class="role-sub">Reviewer for AAAI, ICRA, RA-L, Autonomous Robots</div>
+        </div>
+      </div>
+    </section>
+
+    <footer>
+      © 2026 Dongmyeong Lee
+    </footer>
+  </main>
+</body>
+</html>
