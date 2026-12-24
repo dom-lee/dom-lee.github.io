@@ -1,0 +1,142 @@
+\documentclass[10pt,letterpaper]{article}
+
+\usepackage[top=0.52in,bottom=0.52in,left=0.55in,right=0.55in]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+% --- Font options (uncomment one) ---
+\renewcommand{\rmdefault}{XCharter-TLF}        % Crisp editorial serif (avoids XCharter.sty's T2A Cyrillic requirement)
+% \usepackage{newpxtext,newpxmath}             % Palatino (classic academic serif)
+% \usepackage[sfdefault,scale=0.92]{inter}     % Inter (modern Silicon Valley sans-serif)
+% \usepackage{lmodern}                         % Computer Modern (traditional LaTeX)
+\usepackage{microtype}
+\usepackage{xcolor}
+\usepackage{titlesec}
+\usepackage{enumitem}
+\usepackage{hyperref}
+
+\definecolor{linkblue}{HTML}{1259A8}
+\definecolor{muted}{HTML}{4A4A4A}
+
+\hypersetup{
+    colorlinks=true,
+    urlcolor=linkblue,
+    linkcolor=linkblue,
+    pdfauthor={Dongmyeong Lee},
+    pdftitle={Dongmyeong Lee - CV}
+}
+
+\pagestyle{empty}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{1.5pt}
+
+% Section formatting (all-black classic)
+\titleformat{\section}
+    {\large\bfseries\scshape}
+    {}
+    {0em}
+    {}
+    [\vspace{1.5pt}{\titlerule[0.75pt]}]
+\titlespacing*{\section}{0pt}{10pt}{5pt}
+
+% List formatting
+\setlist[itemize]{leftmargin=1.15em, topsep=0.5pt, partopsep=0pt, itemsep=2.5pt, parsep=0pt}
+
+% Helper macros
+\newcommand{\cvlink}[2]{\href{#1}{\textcolor{linkblue}{\small[#2]}}}
+\newcommand{\me}{\textbf{\color{black}D.\ Lee}}
+\newcommand{\venue}[2]{\textcolor{black}{\textit{#1}, #2}}
+\newcommand{\Cpp}{C\nolinebreak[4]\kern-.04em\raisebox{.22ex}{\footnotesize +\kern-.06em+}}
+\newcommand{\exphead}[3]{%
+    \textbf{#1} \;\textbar\; \textit{#2} \hfill {\small\color{muted}#3}\par%
+}
+
+\begin{document}
+
+% ==================== HEADER ====================
+\begin{center}
+    {\LARGE\bfseries Dongmyeong Lee\par}\vspace{4.5pt}
+    {\small
+        \href{mailto:domlee@utexas.edu}{domlee@utexas.edu} \;\textbar\;
+        \href{https://domlee.info}{domlee.info} \;\textbar\;
+        \href{https://scholar.google.com/citations?user=7RRF_yIAAAAJ}{Google Scholar}
+    }\\[3pt]
+    {\small\color{muted}\textit{Research Interests:} Humanoid Robotics, Real-to-Sim-to-Real, Long-Term Autonomy}
+\end{center}
+\vspace{-4pt}
+
+% ==================== EDUCATION ====================
+\section{Education}
+\textbf{The University of Texas at Austin} \;\textbar\; Ph.D.\ in Computer Science \hfill {\small\color{muted}Sep.\ 2023 -- Present}\\
+{\small\color{muted}Advisor: Prof.\ Joydeep Biswas (Autonomous Mobile Robotics Lab)}\\[2.5pt]
+\textbf{University of Michigan} \;\textbar\; M.S.\ in Mechanical Engineering \hfill {\small\color{muted}Sep.\ 2021 -- Apr.\ 2023}\\
+{\small\color{muted}Advisor: Prof.\ Jessy W.\ Grizzle (Biped Robotics Lab)}\\[2.5pt]
+\textbf{Seoul National University} \;\textbar\; B.S.\ in Mechanical \& Aerospace Engineering \hfill {\small\color{muted}Mar.\ 2011 -- Feb.\ 2017}
+
+% ==================== PUBLICATIONS ====================
+\section[Publications \& Preprints]{Publications \& Preprints \normalfont\footnotesize\color{muted}(* equal contribution)}
+\begin{enumerate}[leftmargin=1.35em, topsep=2pt, itemsep=3pt, parsep=0pt]
+    \item \textbf{ProprioGround: Distributional Grounding for Humanoid Real-to-Sim-to-Real Transfer}\\
+    {\small\color{muted}\me, A.\ Lu, Z.\ Xu, G.\ Warnell, P.\ Stone, J.\ Biswas. \venue{RSS}{2027} (under review).}
+
+    \item \textbf{BEV-Patch-PF: Particle Filtering with BEV-Aerial Feature Matching for Off-Road Geo-Localization}\\
+    {\small\color{muted}\me, J.\ Quattrociocchi, C.\ Ellis, R.\ Rana, A.\ Adkins, A.\ Uccello, G.\ Warnell, J.\ Biswas. \venue{ICRA}{2026}.}
+    \cvlink{https://arxiv.org/abs/2512.15111}{arXiv} \cvlink{https://amrl.cs.utexas.edu/bev-patch-pf/}{Web} \cvlink{https://github.com/ut-amrl/bev-patch-pf}{Code}
+
+    \item \textbf{Learning Agile Striker Skills for Humanoid Soccer Robots from Noisy Sensory Input}\\
+    {\small\color{muted}Z.\ Xu, M.\ Seo, \me, H.\ Fu, J.\ Hu, J.\ Cui, Y.\ Jiang, Z.\ Wang, A.\ Brund, J.\ Biswas, P.\ Stone. \venue{ICRA}{2026}.}
+    \cvlink{https://arxiv.org/abs/2512.06571}{arXiv} \cvlink{https://humanoidsoccer.github.io}{Web} \cvlink{https://github.com/Daffan/humanoid-soccer}{Code}
+
+    \item \textbf{OVerSeeC: Open-Vocabulary Costmap Generation from Satellite Images and Natural Language}\\
+    {\small\color{muted}R.\ Rana, J.\ Quattrociocchi, \me, C.\ Ellis, A.\ Adkins, A.\ Uccello, G.\ Warnell, J.\ Biswas. \venue{ICRA}{2026}.}
+    \cvlink{https://arxiv.org/abs/2602.18606}{arXiv} \cvlink{https://amrl.cs.utexas.edu/overseec/}{Web} \cvlink{https://github.com/ut-amrl/overseec}{Code}
+
+    \item \textbf{Spatiotemporal Contrastive Learning for Cross-View Video Localization in Unstructured Off-Road Terrains}\\
+    {\small\color{muted}Z.\ Deng, \me, A.\ Adkins, J.\ Quattrociocchi, C.\ Ellis, J.\ Biswas. \venue{arXiv:2506.05250}{2025}.}
+    \cvlink{https://arxiv.org/abs/2506.05250}{arXiv} \cvlink{https://www.youtube.com/watch?v=y5wL8nUEuH0}{Video}
+
+    \item \textbf{CLOVER: Context-Aware Long-Term Object Viewpoint- and Environment-Invariant Representation Learning}\\
+    {\small\color{muted}A.\ Adkins*, \me*, J.\ Biswas. \venue{RA-L}{2025}.}
+    \cvlink{https://arxiv.org/abs/2407.09718}{arXiv} \cvlink{https://github.com/ut-amrl/clover}{Code} \cvlink{https://www.youtube.com/watch?v=Pz_u3ORTIWc}{Video}
+
+    \item \textbf{Informable Multi-Objective and Multi-Directional RRT* System for Robot Path Planning}\\
+    {\small\color{muted}J.-K.\ Huang, Y.\ Tan, \me, V.\ Desaraju, J.\ W.\ Grizzle. \venue{ICRA}{2023}.}
+    \cvlink{https://arxiv.org/abs/2205.14853}{arXiv} \cvlink{https://github.com/UMich-BipedLab/IMOMD-RRTStar}{Code} \cvlink{https://www.youtube.com/watch?v=NYrYsh_4nfo}{Video}
+\end{enumerate}
+
+% ==================== EXPERIENCE ====================
+\section{Experience}
+
+\exphead{Autonomous Mobile Robotics Lab (AMRL), UT Austin}{Graduate Research Assistant}{Sep.\ 2023 -- Present}
+\begin{itemize}
+    \item \textbf{Humanoid Real-to-Sim-to-Real} (ProprioGround, Booster T1/T2): Transferred unseen jogging policies to hardware where standard domain randomization fails by matching real and simulated stochastic dynamics from walking proprioception alone, jointly learning simulator parameter distributions and a stochastic residual via RL.
+    \item \textbf{UT Austin Villa Humanoid Soccer} (Team Lead, RoboCup 2025--2026): Led the autonomous 3v3 humanoid soccer team on Booster T1 (Jetson Orin); architected and built the onboard perception-to-control stack (sim-to-real RL locomotion, vision, and field localization) for real-time ROS~2/\Cpp\ deployment. \cvlink{https://www.cs.utexas.edu/~AustinVilla/humanoid/}{Web}
+    \item \textbf{Off-Road \& Long-Term Autonomy:} Built 10\,Hz GPS-free ground-robot localization under heavy canopy and shadows (BEV-Patch-PF) and outdoor campus object re-identification across weather and lighting shifts (CLOVER).
+\end{itemize}
+\vspace{4pt}
+
+\exphead{Biped Robotics Lab, University of Michigan}{Graduate Research Assistant}{Sep.\ 2021 -- Apr.\ 2023}
+\begin{itemize}
+    \item \textbf{Cassie Bipedal Autonomy:} Built an autonomy stack for 400\,m outdoor and 200\,m indoor bipedal navigation without HD maps or GPS, combining OpenStreetMap routing, particle-filter localization, and semantic LiDAR--camera fusion. \cvlink{https://www.youtube.com/watch?v=1S78UwkE0yg}{Video}
+\end{itemize}
+\vspace{4pt}
+
+\exphead{Samsung Electronics Co., Ltd.}{Mechanical Engineer, Consumer Electronics (Suwon, Korea)}{Feb.\ 2017 -- Apr.\ 2021}
+\begin{itemize}
+    \item \textbf{Home Appliances:} Owned mechanical design, CAD prototyping, and overseas mass-production ramp.
+\end{itemize}
+
+% ==================== TECHNICAL SKILLS ====================
+\section{Technical Skills}
+\begin{itemize}[leftmargin=0pt, label={}, labelsep=0pt, itemsep=1.5pt]
+    \item \textbf{Software \& ML:} Python, \Cpp, PyTorch, TensorRT, ONNX, MuJoCo (mjlab), Isaac Sim (Isaac Lab)
+    \item \textbf{Robotics \& Hardware:} ROS~2, Jetson Orin, Booster T1/T2, Cassie
+\end{itemize}
+
+% ==================== HONORS & SERVICE ====================
+\section{Honors \& Academic Service}
+\begin{itemize}
+    \item \textbf{RoboCup Humanoid Soccer (UT Austin Villa):} 4th of 22 teams (semi-finalist, Large Robot Division, 2026)
+    \item \textbf{Reviewer:} AAAI, ICRA, RA-L, Autonomous Robots
+\end{itemize}
+
+\end{document}
